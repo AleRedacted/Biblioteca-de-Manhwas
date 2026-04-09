@@ -7,7 +7,7 @@ app = FastAPI(title="Minha Biblioteca de Manhwas!")
 class Livro(BaseModel):
     id: int
     titulo: str
-    autor: str
+    autor: strgi
     categoria: str 
 
 biblioteca = [
@@ -79,4 +79,3 @@ def deletar_livro(livro_id: int):
     raise HTTPException(status_code=404, detail="Não deu para deletar já que nem existe.")
 
 
-    
